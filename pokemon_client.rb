@@ -21,6 +21,7 @@ class PokemonClient
     data = JSON.parse(response.body)
 
     @cache.write(key, data)
+    #aplicar tratamento de erros de timeouts e erros de rede (ex: Timeout::Error, Net::OpenTimeout, Net::ReadTimeout, etc.).
 
     data
   end

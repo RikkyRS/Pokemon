@@ -1,5 +1,6 @@
 require_relative "./lib/pokemon_client"
 require_relative "./lib/formatter"
+#lib?
 
 class PokemonCLI
   def initialize

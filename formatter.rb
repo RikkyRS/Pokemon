@@ -41,7 +41,7 @@ class Formatter
     ----------------------------------
     🟡 Quem é esse pokémon? #{name.capitalize}
     🔵 ID: #{id}
-    🟣 Tipos: #{types.capitalize}
+    🟣 Tipos: #{types.capitalize} //usa types.capitalize, mas types já está formatado com cores/emojis; isso pode quebrar a formatação.
     🟢 Altura: #{height_m} M
     🟠 Peso: #{weight_kg} Kg
 
